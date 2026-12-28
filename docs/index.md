@@ -41,7 +41,8 @@ features:
 <div class="sponsor-container">
   <h2>Sponsored by</h2>
   <!-- SPONSORS_START -->
-<div class="sponsors-list"><div class="sponsors-list-medium"><div class="sponsor-item-medium"><a href="https://github.com/jasonrm" title="Jason R. McNeil" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/39949?u=69c0e4fb08c439250978d41dbc3371d2f0609b98&v=4&s=96" alt="Jason R. McNeil"></a></div>
+<div class="sponsors-list"><div class="sponsors-list-large"><div class="sponsor-item-large"><a href="https://monbillet.ch" title="monbillet.ch" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/80467109?v=4&s=256" alt="monbillet.ch"></a><div class="sponsor-name"><a href="https://monbillet.ch" target="_blank" rel="noopener">monbillet.ch</a></div></div>
+</div><hr><div class="sponsors-list-medium"><div class="sponsor-item-medium"><a href="https://github.com/jasonrm" title="Jason R. McNeil" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/39949?u=69c0e4fb08c439250978d41dbc3371d2f0609b98&v=4&s=96" alt="Jason R. McNeil"></a></div>
 <div class="sponsor-item-medium"><a href="https://ofcompute.rs/" title="Vincent Berset" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/5173120?u=95efc76cd8fc804536dc6dd25781a95b650bf902&v=4&s=96" alt="Vincent Berset"></a></div>
 </div><hr><div class="sponsors-list-small"><a class="sponsor-item-small" href="https://lets-book.com/" title="Let's Book" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/60887869?v=4&s=48" alt="Let's Book"></a>
 <a class="sponsor-item-small" href="https://heysora.net" title="HeySora" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/17962248?u=f648cc7bd2aca843662fc8166e206e0b047f075a&v=4&s=48" alt="HeySora"></a>
